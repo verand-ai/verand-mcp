@@ -25,7 +25,7 @@ The first time a Verand tool is used, a browser window opens. Sign in to Verand 
 
 - Read your sites, articles, site issues, rankings, Search Console and GA4 data, and AI search visibility per assistant
 - Generate drafts, run research and analyses, and open a published page for a refresh. These use your plan's monthly allowance, the same as the dashboard
-- Edit a draft, with every check re-run, and propose a fix for a failing check with before-and-after validation
+- Edit a draft, with every check re-run, and propose a fix for a failing check with before-and-after validation (a change to a draft already marked Ready sends it back to In review)
 - Save facts about your business to your knowledge base, and update your Brand Hub after showing you the change
 - Publish a draft marked Ready in Verand, or apply a fix from your Issues list to your live pages (up to 10 at a time), only if an account owner has turned that on in Verand, and only after the exact text is shown to you and you say yes
 

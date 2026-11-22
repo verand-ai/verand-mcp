@@ -66,7 +66,7 @@ Any client that supports remote MCP servers over HTTP can connect. Paste the end
 
 - Read your sites, articles, site issues, rankings, Search Console and GA4 data, and AI search visibility per assistant
 - Generate drafts, run research and analyses, and open a published page for a refresh. These use your plan's monthly allowance, the same as the dashboard
-- Edit a draft the way the editor does, with every check re-run, and propose a fix for a failing check with before-and-after validation
+- Edit a draft the way the editor does, with every check re-run, and propose a fix for a failing check with before-and-after validation (a change to a draft already marked Ready sends it back to In review)
 - Save facts about your business to your knowledge base, and update your Brand Hub after showing you the change
 - Publish a draft marked Ready in Verand to your site, or apply a fix from your Issues list to your live pages (up to 10 at a time), but only if an account owner has turned on **Allow AI assistants to publish and apply fixes**, and only after the assistant shows you the exact text and you say yes
 
