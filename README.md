@@ -68,16 +68,16 @@ Any client that supports remote MCP servers over HTTP can connect. Paste the end
 - Generate drafts, run research and analyses, and open a published page for a refresh. These use your plan's monthly allowance, the same as the dashboard
 - Edit a draft the way the editor does, with every check re-run, and propose a fix for a failing check with before-and-after validation
 - Save facts about your business to your knowledge base, and update your Brand Hub after showing you the change
-- Publish an approved article to your site, or apply a fix from your Issues list to your live pages (up to 10 at a time), but only if an account owner has turned on **Allow AI assistants to publish and apply fixes**, and only after the assistant shows you the exact text and you say yes
+- Publish a draft marked Ready in Verand to your site, or apply a fix from your Issues list to your live pages (up to 10 at a time), but only if an account owner has turned on **Allow AI assistants to publish and apply fixes**, and only after the assistant shows you the exact text and you say yes
 
 ## What it can never do
 
-- Publish an article you haven't reviewed and approved in the chat
+- Publish an article you haven't reviewed and approved in the chat, or one nobody has marked Ready
 - Change a live page in a way you haven't seen and approved in the chat
 - Override a hard-tier compliance block, or a review-tier flag without the account owner's switch and written reason
 - Delete an article, a draft or a page
 
-Publishing and applying fixes are **off** until an account owner switches them on in Verand, under Settings, Integrations, MCP connections. Each approval is tied to the exact text you were shown: if it changes, or 30 minutes pass, the publish is refused and the assistant has to show you the new version. The same compliance gate as the dashboard runs again at the moment of publishing. On a GitHub site, publishing opens a pull request rather than changing the live site.
+Publishing and applying fixes are **off** until an account owner switches them on in Verand, under Settings, Integrations, MCP connections. Each approval is tied to the exact text you were shown: if it changes, or 30 minutes pass, the publish is refused and the assistant has to show you the new version. A live publish also needs the draft marked Ready in Verand: a draft the assistant approves stays In review until someone clicks Confirm Ready in the dashboard, unless an account owner has also switched on **Let AI assistants mark drafts Ready without a dashboard click**. The same compliance gate as the dashboard runs again at the moment of publishing. On a GitHub site, publishing opens a pull request rather than changing the live site.
 
 The last two lines above aren't promises about behaviour. There's no tool that deletes your articles, pages, briefs or knowledge base, and no tool can clear a hard-tier compliance block, so no instruction, mistake or prompt injection can reach one. The only things it can remove are a tracked keyword or a Brand Hub entry, each after you name it and say yes.
 

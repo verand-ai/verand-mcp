@@ -19,4 +19,4 @@ This repository holds configuration and instructions only (manifests, an MCP ser
 - Sign-in is OAuth 2.1 with PKCE. There is no API key and no shared secret in any client configuration.
 - Every tool call runs as the signed-in user, with that user's permissions, against their own account's data.
 - A user can see and revoke every connected client in Verand, under Settings, Integrations, MCP connections.
-- Publishing from an AI assistant and applying fixes to a live site are off until an account owner turns them on, and each one needs the person's approval of the exact text, tied to that text by a short-lived code.
+- Publishing from an AI assistant and applying fixes to a live site are off until an account owner turns them on, and each one needs the person's approval of the exact text, tied to that text by a short-lived code. A live publish also needs the draft marked Ready in the Verand dashboard, unless an account owner has switched on "Let AI assistants mark drafts Ready without a dashboard click".

@@ -27,11 +27,11 @@ The first time a Verand tool is used, a browser window opens. Sign in to Verand 
 - Generate drafts, run research and analyses, and open a published page for a refresh. These use your plan's monthly allowance, the same as the dashboard
 - Edit a draft, with every check re-run, and propose a fix for a failing check with before-and-after validation
 - Save facts about your business to your knowledge base, and update your Brand Hub after showing you the change
-- Publish an approved article, or apply a fix from your Issues list to your live pages (up to 10 at a time), only if an account owner has turned that on in Verand, and only after the exact text is shown to you and you say yes
+- Publish a draft marked Ready in Verand, or apply a fix from your Issues list to your live pages (up to 10 at a time), only if an account owner has turned that on in Verand, and only after the exact text is shown to you and you say yes
 
 ## What it can never do
 
-- Publish an article you haven't approved in the chat, or change a live page in a way you haven't seen
+- Publish an article you haven't approved in the chat, or one nobody has marked Ready, or change a live page in a way you haven't seen
 - Override a hard-tier compliance block
 - Delete an article, a draft or a page. There's no tool for it
 
@@ -39,7 +39,7 @@ The first time a Verand tool is used, a browser window opens. Sign in to Verand 
 
 - **Network:** every tool call goes to Verand's hosted server at `app.verand.ai`, which reads and writes your own Verand account's data, scoped to your sign-in. Sign-in goes through Verand's OAuth server (hosted on Supabase, at `rknxrqatqexzvieekdlo.supabase.co`).
 - **Remote tool set:** the tools are served by Verand at runtime, so the pinned commit covers this configuration and the skill, not the tool list. Read-only tools carry `readOnlyHint: true`; every write tool carries `readOnlyHint: false`, and the ones that change something on your live site or override a review-tier compliance flag also carry `destructiveHint: true`.
-- **Writes that reach your website:** publishing an article and applying fixes go through your site's own Verand connection (WordPress, or a pull request on GitHub). Both are off until an account owner switches on "Allow AI assistants to publish and apply fixes", and each needs a confirmation code tied to the exact text you approved.
+- **Writes that reach your website:** publishing an article and applying fixes go through your site's own Verand connection (WordPress, or a pull request on GitHub). Both are off until an account owner switches on "Allow AI assistants to publish and apply fixes", and each needs a confirmation code tied to the exact text you approved. A live publish also needs the draft marked Ready in Verand, unless an account owner has switched on "Let AI assistants mark drafts Ready without a dashboard click".
 - **Cost:** generating drafts, research and analyses draws on your Verand plan's monthly allowance. There are no overage charges: at the cap, the tool says so and stops.
 - **Local process and credentials:** `npx` downloads and runs `mcp-remote@0.15.2`. On first use it opens a localhost callback port and your browser, and stores OAuth tokens under `~/.mcp-auth`. Without a stored token, an unattended run fails at Hermes's connect timeout instead of hanging. No credentials are in this repository.
 - No telemetry from the package, no background process beyond the MCP server process Hermes starts, and no self-updater.
