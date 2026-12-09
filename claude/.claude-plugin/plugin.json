@@ -12,7 +12,7 @@
   "repository": "https://github.com/verand-ai/verand-mcp",
   "license": "MIT",
   "keywords": ["seo", "ai-visibility", "rank-tracking", "search-console", "content", "compliance"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://verand.ai/help/the-mcp-connector",
   "supportUrl": "https://verand.ai/contact",
   "privacyPolicyUrl": "https://verand.ai/privacy",
