@@ -1,0 +1,26 @@
+{
+  "name": "verand",
+  "displayName": "Verand",
+  "version": "1.1.0",
+  "description": "Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve.",
+  "author": {
+    "name": "Verand",
+    "email": "support@verand.ai",
+    "url": "https://verand.ai"
+  },
+  "homepage": "https://verand.ai/mcp",
+  "repository": "https://github.com/verand-ai/verand-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "ai-visibility", "rank-tracking", "search-console", "content", "compliance"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://verand.ai/help/the-mcp-connector",
+  "supportUrl": "https://verand.ai/contact",
+  "privacyPolicyUrl": "https://verand.ai/privacy",
+  "termsOfServiceUrl": "https://verand.ai/terms",
+  "mcpServers": {
+    "verand": {
+      "type": "http",
+      "url": "https://app.verand.ai/mcp"
+    }
+  }
+}
